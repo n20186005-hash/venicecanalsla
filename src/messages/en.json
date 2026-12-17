@@ -1,9 +1,9 @@
 {
   "meta": {
     "title": "Venice Canals Los Angeles | Walking Map, Parking & Visitor Guide",
-    "description": "Visit the Venice Canals in Los Angeles with a free walking map, nearby parking tips, photo spots, and visitor rules. No ticket or reservation required.",
+    "description": "Start at Dell Avenue and South Venice Boulevard in Los Angeles. Find the Carroll Canal walkway, public footbridges and the way back to Venice Beach.",
     "ogTitle": "Venice Canals Los Angeles | Walking Map, Parking & Visitor Guide",
-    "ogDescription": "Visit the Venice Canals in Los Angeles with a free walking map, nearby parking tips, photo spots, and visitor rules. No ticket or reservation required.",
+    "ogDescription": "Start at Dell Avenue and South Venice Boulevard in Los Angeles. Find the Carroll Canal walkway, public footbridges and the way back to Venice Beach.",
     "ogImageAlt": "Venice Canal Historic District in Venice, California"
   },
   "header": {
@@ -22,7 +22,7 @@
   },
   "hero": {
     "title": "Venice Canals Los Angeles – Historic District Walking Guide",
-    "subtitle": "Historic Canal District - Los Angeles Hidden Gem with Tranquil Water Views",
+    "subtitle": "From Dell Avenue to the footpaths along Carroll Canal",
     "rating": "4.6",
     "reviewCount": "13,207 reviews",
     "type": "Historic District · LA Must-Visit",
@@ -63,12 +63,12 @@
       {
         "id": "features",
         "title": "District Features",
-        "content": "Six canals survive from the original 1905 network:\n\n• Carroll, Linnie, Howland and Sherman Canals run east to west across the district\n• Eastern Canal and Grand Canal run north to south along the edges\n\nBetween the waterways, quiet pedestrian lanes are lined with a rich mix of housing - early bungalows, Mediterranean Revival homes and striking contemporary architecture. Private arched bridges and footpaths cross every canal, creating the intimate, water-fronted streetscape that draws visitors from around the world."
+        "content": "Four canals run across the neighborhood. From north to south they are Carroll, Linnie, Howland and Sherman. Grand Canal runs along the west side and Eastern Canal along the east. Dell Avenue carries traffic across four road bridges. Nine separate footbridges link the paths."
       },
       {
         "id": "location",
         "title": "Location",
-        "content": "The surviving canal district sits in the Venice area of Los Angeles, roughly between Washington Boulevard to the north and Venice Boulevard to the south, with Pacific Avenue to the east and Strongs Drive to the west. The official address is Venice, CA 90292.\n\nDowntown Los Angeles is about a 30-40 minute drive away, and the district is a short walk from the sand at Venice Beach. Street parking nearby is limited and time-restricted, so many visitors park in public lots around Venice Boulevard and walk in, or arrive by bike along the beachfront bike path."
+        "content": "Venice Boulevard is north of the canals and Washington Boulevard is south. Pacific Avenue lies between the canals and the beach. Coming from the ocean along South Venice Boulevard, cross Pacific at the lights and continue inland to Dell Avenue."
       },
       {
         "id": "wildlife",
@@ -140,27 +140,27 @@
     "fromCenter": "From Downtown Los Angeles",
     "fromCenterDesc": "Drive about 30-40 minutes from downtown LA. Take I-10 W to I-405 S to Venice Blvd exit.",
     "fromStation": "From Union Station",
-    "fromStationDesc": "Take the Metro E Line from Union Station directly to Downtown Santa Monica, then transfer to a local bus or rideshare to Venice Canals.",
+    "fromStationDesc": "From Union Station, take the A Line toward Long Beach and change at 7th Street/Metro Center for the E Line toward Santa Monica. Plan a separate bus or rideshare connection to Venice.",
     "fromAirport": "From Los Angeles International Airport (LAX)",
     "fromAirportDesc": "About 20 minutes drive from LAX. Take Lincoln Blvd north to Venice Blvd, then head west to the canal district.",
     "publicTransport": "Public Transport",
     "publicTransportDesc": "Take LA Metro Expo Line to Downtown Santa Monica station, then transfer to bus or bike share to reach the canal district.",
     "walking": "Walking or Biking",
-    "walkingDesc": "If you're staying at a hotel near Venice Beach, you can walk or bike to the canal district.",
+    "walkingDesc": "From Ocean Front Walk, follow South Venice Boulevard inland. Leave the beach bike path before heading to the canal footpaths.",
     "driving": "Driving & Parking",
     "drivingDesc": "There is street parking around the canal district, but pay attention to parking restrictions and time limits. It is recommended to park near Venice Blvd."
   },
   "route": {
     "title": "Recommended Visit Route",
-    "overview": "Venice Canal Historic District is perfect for a 1-2 hour leisurely visit. We recommend arriving in the morning or evening, strolling along the pedestrian walkways beside the canals, and enjoying the beautiful architecture and tranquil water views. Plan about 1-2 hours for the entire visit.",
+    "overview": "Choose a turnaround before you set off. For a short walk, use the meeting of Carroll and Grand canals. To see a second waterway, follow Grand south to Linnie.",
     "steps": [
-      "Start at the district entrance on Venice Boulevard where Dell Avenue meets it, then step onto the first canal footpath",
-      "Follow the path along Carroll Canal, one of the four east-west canals, and enjoy the calm water views",
-      "Cross the arched pedestrian bridges and photograph the reflections from different angles",
-      "Continue along Linnie, Howland and Sherman Canals to see how each waterway has its own character",
-      "Walk down Grand Canal or Eastern Canal, the two north-south waterways that frame the district",
-      "Rest on a bench beside the water and take in the quiet neighbourhood atmosphere",
-      "Finish by walking the short distance to Venice Beach (about 10 minutes) to continue your day"
+      "Find Dell Avenue on the south side of Venice Boulevard, east of Pacific Avenue.",
+      "Walk south to Carroll Canal, the first east–west waterway.",
+      "Before crossing the road bridge, turn right onto the public path beside Carroll.",
+      "Walk west to Grand Canal. Look back along Carroll to spot the Dell Avenue bridge for your return.",
+      "For a longer walk, use the public footbridge across Carroll near Grand and follow the bank of Grand south toward Linnie.",
+      "Retrace your steps to Dell. If a path is closed, turn back at the sign. Keep driveways and docks clear.",
+      "Back at South Venice Boulevard, go west across Pacific Avenue for Ocean Front Walk and the beach."
     ]
   },
   "photoSpots": {
@@ -407,8 +407,13 @@
   },
   "semanticIntro": {
     "breadcrumb": "Breadcrumb",
-    "crumbs": ["Venice Canal Historic District", "Venice", "California", "United States"],
-    "welcome": "Welcome to Venice Canal Historic District, widely recognized as the central Venice Canals. Located in the heart of Venice, California, United States, this destination serves as a primary hub for travelers visiting the region."
+    "crumbs": [
+      "Venice Canal Historic District",
+      "Venice",
+      "California",
+      "United States"
+    ],
+    "welcome": "For the Venice Canals, head inland from Venice Beach. Ocean Front Walk follows the sand. A few blocks east, the public paths run between the water and people’s front gardens. Meet at Dell Avenue and South Venice Boulevard if you want to start together."
   },
   "landmarks": {
     "title": "Landmarks & Attractions Around Venice Canals",
@@ -424,7 +429,7 @@
       },
       {
         "name": "Muscle Beach Venice",
-        "desc": "Famous outdoor gym and historic landmark on Venice Beach, close to the canal entrance at Pacific Ave."
+        "desc": "The outdoor gym is on the beachfront at Ocean Front Walk, west of the canals."
       },
       {
         "name": "Marina del Rey",
@@ -436,7 +441,7 @@
       },
       {
         "name": "Venice Sign & Pacific Avenue",
-        "desc": "The classic 'Venice' sign and the tree-lined gateway at Venice Blvd and Pacific Ave mark the canal district entrance."
+        "desc": "Look for the Venice sign at Windward and Pacific. For the canals, continue south to Venice Boulevard and turn inland."
       }
     ]
   },
@@ -445,20 +450,20 @@
     "intro": "Quick answers to the questions visitors ask most about the Venice canals.",
     "items": [
       {
-        "q": "Where is Venice Canal Historic District located?",
-        "a": "Venice Canal Historic District is located in the Venice neighborhood of Los Angeles, California, United States (Venice, CA 90292)."
+        "q": "Where should I meet someone for the canal walk?",
+        "a": "Use Dell Avenue at South Venice Boulevard in Venice, Los Angeles. Walk south together to Carroll Canal. A pin for Venice Beach may leave you several blocks away on the oceanfront."
       },
       {
         "q": "Is Venice Canal Historic District free to visit?",
         "a": "Yes, Venice Canal Historic District is a public neighborhood that is free to visit year-round and is open 24 hours a day."
       },
       {
-        "q": "How far are the Venice Canals from Venice Beach?",
-        "a": "The canal district sits just inland from the shore - about a 5-10 minute walk east of the Venice Beach Boardwalk and Ocean Front Walk."
+        "q": "Are Venice Beach and the Venice Canals the same stop?",
+        "a": "They are separate stops in the same neighborhood. Choose Ocean Front Walk for the sand, shops and outdoor gym. Head east across Pacific Avenue for the residential waterways."
       },
       {
-        "q": "Can you rent boats or kayaks in the Venice canals?",
-        "a": "There are no boat- or kayak-rental stands inside the canal district - it is a residential tidal waterway, not a rental venue. Visitors are welcome to paddle human-powered craft (kayaks, canoes and rowboats) that they bring themselves, provided they are non-motorized and follow local rules. Motorboats are not allowed. The nearest kayak and stand-up-paddleboard rentals are at the Venice Beach oceanfront and the nearby marina."
+        "q": "Can I sit on an empty dock?",
+        "a": "A dock beside a house can be private even without a gate. Rest off the walking line in a public space and leave boats, moorings and landing steps alone."
       },
       {
         "q": "When was Venice Canal Historic District built?",
@@ -597,53 +602,61 @@
     "navTitle": "Visitor Guides",
     "walking-map": {
       "navLabel": "Walking Map",
-      "metaTitle": "Venice Canals Walking Map & Loop | Free Self-Guided Route",
-      "metaDescription": "A practical Venice Canals walking map: the full loop distance, time, entrances, arched bridges and the best order to explore the historic district on foot.",
-      "h1": "Venice Canals Walking Map & Self-Guided Loop",
-      "intro": "The Venice Canal Historic District is best explored on foot. The six surviving canals form a compact, walkable grid of quiet pedestrian paths and arched footbridges. This walking map gives you a simple loop, realistic timing and the key access points so you can see the whole district in under an hour.",
+      "metaTitle": "Venice Canals Walking Map | Dell Avenue to Carroll Canal",
+      "metaDescription": "Walk west from Dell Avenue along Carroll Canal to Grand Canal. Find the footbridge toward Linnie, a short return route and the turn for Venice Beach.",
+      "h1": "Venice Canals Walking Map: Carroll Canal to Grand Canal",
+      "intro": "Start on the north side of the canal district. Walk one bank of Carroll Canal to its western end, then decide whether to cross the water. You can see the canal junction and get back to Dell Avenue without crossing a bridge.",
       "sections": [
         {
           "id": "overview",
-          "title": "The Loop at a Glance",
-          "content": "A relaxed circuit of all six canals covers roughly 1 mile (1.6 km) and takes about 45-60 minutes, including photo stops. The route is flat and entirely on public walkways - no streets to cross except at the entrance. Start and finish at the same point so you never backtrack."
+          "title": "Read the grid from the beach",
+          "content": "With the ocean behind you, Grand Canal is the nearer of the two long north–south canals. Dell Avenue runs through the middle of the district and Eastern Canal is on the far side. Going south from Venice Boulevard, count Carroll, Linnie, Howland and Sherman in that order."
         },
         {
           "id": "start",
-          "title": "Where to Start",
-          "content": "Most visitors begin where Dell Avenue meets Venice Boulevard, just west of Pacific Avenue. This is the main gateway to the canal district and the easiest place to park or arrive on foot from Venice Beach (about a 10-minute walk east). A small bridge here drops you straight onto the first canal path."
+          "title": "From Ocean Front Walk to Dell Avenue",
+          "content": "Leave Ocean Front Walk at South Venice Boulevard and walk inland across Pacific Avenue. Continue to Dell Avenue, then turn right. When you reach the first road bridge, stay on the near bank and take the public path to your right. The water should be on your left."
         },
         {
           "id": "route",
-          "title": "Suggested Walking Order",
-          "content": "1) Cross the entry bridge onto Carroll Canal and walk its length east to west. 2) Turn onto the Grand Canal or Eastern Canal along the district edge. 3) Loop back via Linnie, Howland and Sherman Canals, each with its own character. 4) Recross the arched footbridges for reflections and different angles. 5) Return to the Venice Boulevard gateway. Signage is minimal, so follow the water - every path eventually leads back to a perimeter street."
+          "title": "Turn back at Grand or continue to Linnie",
+          "content": "Follow Carroll west until the view opens along Grand Canal. For the short return, turn around here and keep Carroll on your right all the way back to Dell. For the extension, cross Carroll on the footbridge near the junction. Keep Grand on your right as you walk south to Linnie. Return by the same bridge."
         },
         {
           "id": "bridges",
-          "title": "Bridges & Crossings",
-          "content": "The private arched footbridges are the district's signature photo opportunity. They cross every canal and connect the residential lanes. Stay on the public bridges and paths; the residences and docks between them are private. The perimeter streets (Venice Blvd to the south, Washington Blvd to the north) are where you rejoin the sidewalk grid."
+          "title": "Which bridge are you looking at?",
+          "content": "Cars travel north on Dell from Sherman over four road bridges. The neighborhood also has nine pedestrian bridges. To change banks, look for a crossing that connects two public paths. Steps down to a moored boat or a gate into a garden lead away from the walking route."
         },
         {
           "id": "accessibility",
-          "title": "Accessibility",
-          "content": "The canal paths are pedestrian walkways with steps and arched bridges in places, so wheelchair and stroller access is limited. Flatter alternatives run along the adjacent perimeter streets and the nearby beach path. If mobility is a concern, plan a shorter out-and-back along the Grand Canal rather than the full loop."
+          "title": "Check the return before crossing",
+          "content": "An arched span can hide the slope on the other side. If you use wheels, check the landing and room to turn before committing. If the bank narrows or a barrier blocks the way, go back to Dell along the same bank."
         }
       ],
       "faq": [
         {
-          "q": "How long does the Venice Canals walking loop take?",
-          "a": "A full loop of all six canals takes about 45-60 minutes at a relaxed pace with photo stops. A shorter out-and-back along the Grand Canal can be done in 20-30 minutes."
+          "q": "How much time should I set aside?",
+          "a": "For a 30-minute stop, use 15 minutes as your turnaround limit, even if you have not reached Grand. Allow extra time to get back to the beach or your car."
         },
         {
-          "q": "Where do I start the Venice Canals walk?",
-          "a": "Start where Dell Avenue meets Venice Boulevard, just west of Pacific Avenue. It is the main gateway, the easiest place to park, and about a 10-minute walk from Venice Beach."
+          "q": "What if I reach Linnie first?",
+          "a": "You are south of Carroll. Follow Dell north by one canal to pick up the walk, watching for vehicles at the bridge."
         },
         {
-          "q": "Is the Venice Canals walk free?",
-          "a": "Yes. The canals are a public residential neighborhood with free, open walkways. There is no ticket, tour fee or reservation required to walk the paths."
+          "q": "Which way is the beach from Dell?",
+          "a": "Return north to South Venice Boulevard and turn left. Cross Pacific Avenue at the marked crossing and continue toward Ocean Front Walk."
         },
         {
-          "q": "Can I bring a stroller or wheelchair on the canal paths?",
-          "a": "Access is limited because some paths have steps and arched bridges. Flat perimeter streets and the beach path offer easier alternatives. A shorter Grand Canal out-and-back is the most manageable option."
+          "q": "Can I skip the arched bridges?",
+          "a": "Stay on the north bank of Carroll and return the same way. Check the surface and width as you go. This route does not guarantee step-free access."
+        },
+        {
+          "q": "Can a driver drop me at the first bridge?",
+          "a": "Arrange a legal curbside stop away from the bridge. The route from Venice Boulevard heads south on foot, against the direction of through traffic on Dell."
+        },
+        {
+          "q": "Where can I pause for photos?",
+          "a": "Use a wider part of the public path and let people pass before framing the bridge. Keep gates clear and avoid pointing into windows or stepping onto docks."
         }
       ]
     },

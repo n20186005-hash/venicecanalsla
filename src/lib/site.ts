@@ -25,7 +25,7 @@ export const SITE = {
 
   // Geography
   latitude: 33.9833582,
-  longitude: -118.4723585,
+  longitude: -118.4675949,
   plusCode: 'XGMJ+8X',
 
   // Google Maps
@@ -54,8 +54,7 @@ export const SITE = {
 
 /** Absolute canonical / self URL for a given locale. */
 export function localeUrl(locale: string, suffix = ''): string {
-  // zh is the default locale and lives at the bare root path.
-  const prefix = locale === 'en' ? '/en' : '';
+  const prefix = locale === 'en' ? '/en' : '/zh';
   return `${SITE.baseUrl}${prefix}${suffix}`;
 }
 

@@ -105,6 +105,12 @@ export default function TopicGuide({
               </h2>
               <p className="leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
                 {section.content}
+                {guideKey === 'walking-map' && section.id === 'start' && (
+                  <> <a className="underline" href={`/${locale}/nearby/venice-boardwalk`}>{locale === 'zh' ? '查看威尼斯海滨步道沿线地标' : 'See landmarks along the Venice Beach Boardwalk'}</a></>
+                )}
+                {guideKey === 'walking-map' && section.id === 'bridges' && (
+                  <> <a className="underline" href="https://venicecanals.org/canals/">{locale === 'zh' ? '威尼斯运河协会街区地图' : 'Venice Canals Association neighborhood map'}</a></>
+                )}
               </p>
             </section>
           ))}

@@ -15,7 +15,7 @@ export type GuideKey = (typeof GUIDE_KEYS)[number];
 export function guideUrls(key: GuideKey): { zh: string; en: string } {
   const base = SITE.baseUrl;
   return {
-    zh: `${base}/${key}`,
+    zh: `${base}/zh/${key}`,
     en: `${base}/en/${key}`,
   };
 }

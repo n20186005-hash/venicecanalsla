@@ -53,7 +53,8 @@ export default function SemanticIntro() {
 
         {/* Entity equivalence statement (first-paragraph semantic binding) */}
         <p className="text-lg leading-relaxed" style={{ color: 'var(--text-secondary)' }}>
-          {t('welcome')}
+          {t('welcome')}{' '}
+          <a className="underline" href={`/${locale}/walking-map#route`}>{locale === 'zh' ? '查看从 Carroll 到 Grand 的走法' : 'Follow the walk from Carroll to Grand Canal'}</a>
         </p>
       </div>
     </section>

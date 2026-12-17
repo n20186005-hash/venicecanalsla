@@ -17,7 +17,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const entries: MetadataRoute.Sitemap = [];
   for (const path of paths) {
-    const zhUrl = base + (path.startsWith('/nearby') ? '/zh' : '') + path;
+    const zhUrl = base + '/zh' + path;
     const enUrl = `${base}/en${path}`;
     entries.push({
       url: zhUrl,

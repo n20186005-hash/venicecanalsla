@@ -1,9 +1,9 @@
 {
   "meta": {
     "title": "洛杉矶威尼斯运河 | 步行地图、停车与游玩攻略",
-    "description": "免费游览洛杉矶威尼斯运河：步行地图、周边停车建议、最佳拍照点与游览须知。无需门票、无需预约。",
+    "description": "从洛杉矶 Dell Avenue 与 South Venice Boulevard 路口出发，沿 Carroll Canal 散步。了解公共步桥、住户码头的界线，以及从运河回到威尼斯海滩的方向。",
     "ogTitle": "洛杉矶威尼斯运河 | 步行地图、停车与游玩攻略",
-    "ogDescription": "免费游览洛杉矶威尼斯运河：步行地图、周边停车建议、最佳拍照点与游览须知。无需门票、无需预约。",
+    "ogDescription": "从洛杉矶 Dell Avenue 与 South Venice Boulevard 路口出发，沿 Carroll Canal 散步。了解公共步桥、住户码头的界线，以及从运河回到威尼斯海滩的方向。",
     "ogImageAlt": "美国加州威尼斯 Venice Canal Historic District"
   },
   "header": {
@@ -22,7 +22,7 @@
   },
   "hero": {
     "title": "洛杉矶威尼斯运河｜历史街区步行游览指南",
-    "subtitle": "威尼斯运河历史区 - 洛杉矶的历史遗迹与宁静美景",
+    "subtitle": "从 Dell Avenue 走到 Carroll Canal 岸边",
     "rating": "4.6",
     "reviewCount": "13,207 条评价",
     "type": "历史街区 · 洛杉矶必游",
@@ -63,12 +63,12 @@
       {
         "id": "features",
         "title": "街区特色",
-        "content": "自1905年原始水道网中幸存下来的六条运河：\n\n• Carroll、Linnie、Howland 与 Sherman 运河自西向东横贯街区\n• Eastern 运河与 Grand 运河在街区边缘南北走向\n\n水巷之间宁静的步行道两旁是丰富的住宅形态——早期的平房、地中海复兴风格住宅，以及抢眼的当代建筑。私家拱桥与步道横跨每一条运河，构成吸引世界各地游客的水岸街景。"
+        "content": "从北往南，四条东西向水道依次为 Carroll、Linnie、Howland 和 Sherman。西边是 Grand Canal，东边是 Eastern Canal。Dell Avenue 上有四座通车桥，街区内另有九座步桥连接各段步道。"
       },
       {
         "id": "location",
         "title": "地理位置",
-        "content": "幸存的运河区位于洛杉矶市威尼斯区域：北临 Washington Boulevard，南接 Venice Boulevard，东至 Pacific Avenue 附近，西抵 Strongs Drive。官方地址为 Venice, CA 90292。\n\n从洛杉矶市中心驾车约30-40分钟可达；从威尼斯海滩的沙滩步行片刻即可抵达。周边街道停车位有限且有时间限制，许多游客会将车停在 Venice Boulevard 一带的公共停车场再步行进入，或沿海滨自行车道骑行前往。"
+        "content": "Venice Boulevard 在运河北侧，Washington Boulevard 在南侧，Pacific Avenue 位于海滩与运河之间。从海边沿 South Venice Boulevard 往内陆走，在信号灯处过 Pacific Avenue，继续向东到 Dell Avenue。"
       },
       {
         "id": "wildlife",
@@ -140,27 +140,27 @@
     "fromCenter": "从洛杉矶市中心出发",
     "fromCenterDesc": "从洛杉矶市中心驾车约30-40分钟，沿 I-10 W 转 I-405 S 至 Venice Blvd 出口。",
     "fromStation": "从联合车站（Union Station）出发",
-    "fromStationDesc": "从联合车站乘坐地铁E线（Metro E Line）直达圣莫尼卡市中心，然后转乘当地公交或网约车前往威尼斯运河。",
+    "fromStationDesc": "从联合车站搭往 Long Beach 方向的 A 线，在 7th Street/Metro Center 换乘往 Santa Monica 的 E 线，再安排公交或网约车前往威尼斯区。",
     "fromAirport": "从洛杉矶国际机场（LAX）出发",
     "fromAirportDesc": "从 LAX 驾车约20分钟，沿 Lincoln Blvd 北行至 Venice Blvd，然后向西至运河区。",
     "publicTransport": "公共交通",
     "publicTransportDesc": "可乘坐洛杉矶地铁 Expo 线至 Downtown Santa Monica 站，然后转乘公交或共享单车前往。",
     "walking": "步行或骑行",
-    "walkingDesc": "如果您住在 Venice Beach 附近的酒店，可以步行或骑行前往运河区。",
+    "walkingDesc": "从 Ocean Front Walk 沿 South Venice Boulevard 往内陆走。海滨自行车道和运河步道分开，抵达运河后请步行。",
     "driving": "自驾与停车",
     "drivingDesc": "运河区周围有街道停车位，但需要注意停车限制和时限。建议将车停在 Venice Blvd 附近。"
   },
   "route": {
     "title": "推荐游览路线",
-    "overview": "Venice Canal Historic District 非常适合1-2小时的悠闲游览。建议您在早晨或傍晚到达，沿着运河旁的人行道漫步，欣赏美丽的建筑和宁静的水景。整个游览约需1-2小时。",
+    "overview": "出发前先选好折返点。短程走到 Carroll 与 Grand 两条运河的交汇处。想多看一条水道，就沿 Grand 向南走到 Linnie。",
     "steps": [
-      "从 Venice Boulevard 与 Dell Avenue 相交处的运河区入口进入，踏上第一条运河步道",
-      "沿 Carroll 运河边的步道前行，欣赏宁静的水景",
-      "走过一座座拱形人行桥，从不同角度拍摄水面倒影",
-      "继续穿过 Linnie、Howland 与 Sherman 运河，感受每条水道各自的性格",
-      "沿街区边缘南北走向的 Grand 运河或 Eastern 运河漫步",
-      "在运河边的长椅上小憩，享受安静的社区氛围",
-      "最后步行约10分钟前往威尼斯海滩（Venice Beach），继续美好的一天"
+      "在 Venice Boulevard 南侧找到 Dell Avenue，路口在 Pacific Avenue 以东。",
+      "沿 Dell 向南，遇到的第一条东西向水道就是 Carroll Canal。",
+      "先别过公路桥，在桥前右转，走上 Carroll 岸边的公共步道。",
+      "向西走到 Grand Canal，回头认一下 Carroll 上的 Dell Avenue 桥，返程就朝这座桥走。",
+      "想走远一点，可从 Grand 附近的公共步桥跨过 Carroll，再沿 Grand 岸边向南走到 Linnie。",
+      "沿原路回 Dell。遇到封路标志就折返，别借道住户车道或码头。",
+      "回到 South Venice Boulevard 后，向西穿过 Pacific Avenue，便可前往 Ocean Front Walk 和海滩。"
     ]
   },
   "photoSpots": {
@@ -407,8 +407,13 @@
   },
   "semanticIntro": {
     "breadcrumb": "面包屑导航",
-    "crumbs": ["威尼斯运河历史区", "威尼斯", "加利福尼亚州", "美国"],
-    "welcome": "欢迎来到 Venice Canal Historic District（威尼斯运河历史区），这里被广泛视为威尼斯运河（Venice Canals）的核心地带。它位于美国加利福尼亚州威尼斯市（Venice）的中心区域，是游客探访该地区时的重要目的地与枢纽。"
+    "crumbs": [
+      "威尼斯运河历史区",
+      "威尼斯",
+      "加利福尼亚州",
+      "美国"
+    ],
+    "welcome": "想逛威尼斯运河，先从威尼斯海滩往内陆走。Ocean Front Walk 沿沙滩延伸，往东几个街区才是夹在运河和住户花园之间的公共步道。和同伴会合时，可以约在 Dell Avenue 与 South Venice Boulevard 路口。"
   },
   "landmarks": {
     "title": "威尼斯运河周边的地标与景点",
@@ -424,7 +429,7 @@
       },
       {
         "name": "Muscle Beach Venice",
-        "desc": "威尼斯海滩上的著名户外健身场与历史地标，靠近 Pacific Ave 运河入口。"
+        "desc": "户外健身场位于运河以西、海边的 Ocean Front Walk。"
       },
       {
         "name": "Marina del Rey",
@@ -436,7 +441,7 @@
       },
       {
         "name": "Venice Sign 与 Pacific Avenue",
-        "desc": "经典“Venice”标志与 Venice Blvd / Pacific Ave 的林荫入口是运河区的门户。"
+        "desc": "Venice 招牌在 Windward 与 Pacific 交会处。去运河可沿 Pacific 往南走到 Venice Boulevard，再转向内陆。"
       }
     ]
   },
@@ -445,20 +450,20 @@
     "intro": "快速解答游客关于威尼斯运河最常提出的问题。",
     "items": [
       {
-        "q": "威尼斯运河历史区在哪里？",
-        "a": "Venice Canal Historic District（威尼斯运河历史区）位于美国加利福尼亚州洛杉矶市威尼斯街区（Venice, CA 90292）。"
+        "q": "和同伴约在哪里开始走运河？",
+        "a": "约在洛杉矶威尼斯区 Dell Avenue 与 South Venice Boulevard 交会处，再一起向南走到 Carroll Canal。只发 Venice Beach 定位，可能会让同伴走到几个街区外的海边。"
       },
       {
         "q": "威尼斯运河历史区免费参观吗？",
         "a": "是的，威尼斯运河历史区是对公众开放的历史街区，全年免费参观，且24小时开放。"
       },
       {
-        "q": "威尼斯运河离威尼斯海滩有多远？",
-        "a": "运河区就在海岸内侧不远处——从威尼斯海滩木栈道（Boardwalk）与海滨步行道向东步行约5-10分钟即可到达。"
+        "q": "威尼斯海滩和运河是同一个地方吗？",
+        "a": "两处都在威尼斯区。看沙滩、商店和户外健身场去 Ocean Front Walk；看住宅区水道则要向东过 Pacific Avenue。"
       },
       {
-        "q": "可以在威尼斯运河租船或皮划艇游玩吗？",
-        "a": "运河区内没有租船或皮划艇租赁点——这里是一处住宅区潮汐水道，并非租赁场所。游客可以自带符合规定的人力船只（皮划艇、独木舟、划艇）下水游览，但船只必须为无动力的非机动船，并遵守当地规定。机动船一律禁止。如需租赁，最近的皮划艇与桨板租赁点位于威尼斯海滩海滨及附近的海港。"
+        "q": "没人的码头能坐吗？",
+        "a": "住宅前的码头即使没装门也可能属于住户。休息时选不挡路的公共空间，别踏上登船台阶，也别碰小船和缆绳。"
       },
       {
         "q": "威尼斯运河历史区是什么时候建造的？",
@@ -597,53 +602,61 @@
     "navTitle": "游玩指南",
     "walking-map": {
       "navLabel": "步行地图",
-      "metaTitle": "威尼斯运河步行地图与环线｜免费自助游览路线",
-      "metaDescription": "实用的威尼斯运河步行地图：环线总长、所需时间、入口、拱桥，以及徒步探索历史街区的最佳顺序。",
-      "h1": "威尼斯运河步行地图与自助环线",
-      "intro": "威尼斯运河历史区最适合步行游览。保存下来的六条运河构成一片紧凑、可步行的网格，安静的步行道与拱形人行桥交错其间。这份步行地图为你提供一条简单的环线、真实的时间预估与关键入口，让你不到一小时就能走遍整个街区。",
+      "metaTitle": "洛杉矶威尼斯运河步行地图｜从 Dell Avenue 到 Carroll Canal",
+      "metaDescription": "从 Dell Avenue 沿 Carroll Canal 向西走到 Grand Canal，辨认通向 Linnie 的步桥、短程折返点和返回威尼斯海滩的路口。",
+      "h1": "威尼斯运河步行地图：从 Carroll Canal 到 Grand Canal",
+      "intro": "从街区北侧出发，沿 Carroll Canal 一直走到西端，再决定要不要过桥。不想过桥也能看到两条水道交汇，沿原路就能回到 Dell Avenue。",
       "sections": [
         {
           "id": "overview",
-          "title": "环线一览",
-          "content": "轻松走完六条运河的环线约 1 英里（1.6 公里），含拍照停留约需 45-60 分钟。路线平坦，全程在公共步行道上，除入口外无需横穿马路。起点与终点一致，无需折返。"
+          "title": "从海滩方向认路",
+          "content": "背对大海，先遇到的南北向水道是 Grand Canal。Dell Avenue 从街区中间穿过，另一侧是 Eastern Canal。从 Venice Boulevard 向南，依次是 Carroll、Linnie、Howland 和 Sherman。"
         },
         {
           "id": "start",
-          "title": "从哪里出发",
-          "content": "多数游客从 Dell Avenue 与 Venice Boulevard 相交处进入，位于 Pacific Avenue 西侧不远处。这是运河区的主要门户，停车最方便，从威尼斯海滩步行向东约 10 分钟即可到达。这里的小桥直接将你送上第一条运河步道。"
+          "title": "从海滨步道走到 Dell Avenue",
+          "content": "在 South Venice Boulevard 离开 Ocean Front Walk，往内陆走，穿过 Pacific Avenue。到 Dell Avenue 右转。走到第一座公路桥时留在近岸，向右走上公共步道，水面应在左手边。"
         },
         {
           "id": "route",
-          "title": "建议步行顺序",
-          "content": "1）过入口桥踏上 Carroll 运河，自东向西走完全程。2）沿街区边缘的 Grand 运河或 Eastern 运河前行。3）经 Linnie、Howland 与 Sherman 运河绕回，每条水道各有特色。4）再次走过拱形人行桥，从不同角度拍摄水面倒影。5）回到 Venice Boulevard 门户。街区标识很少，只要沿水而行——每条步道最终都会回到外围街道。"
+          "title": "在 Grand 折返，或继续往 Linnie 走",
+          "content": "沿 Carroll 往西，直到眼前出现南北延伸的 Grand Canal。短线在这里转身，让 Carroll 保持在右手边，走回 Dell。想继续，就在交汇处附近走步桥跨过 Carroll，沿 Grand 向南走，水面在右手边。到 Linnie 后折返，从同一座桥回来。"
         },
         {
           "id": "bridges",
-          "title": "桥梁与过桥",
-          "content": "私家的拱形人行桥是街区的招牌取景点，横跨每条运河、连接各条住宅巷道。请只在公共桥梁与步道上活动，桥间住宅与私家码头为私人区域。外围街道（南侧 Venice Blvd、北侧 Washington Blvd）是重新回到人行道的出口。"
+          "title": "眼前是哪一种桥？",
+          "content": "车辆从 Sherman 沿 Dell 单向向北，途中经过四座公路桥。街区另有九座人行桥。换岸时认准两端连接公共步道的桥。通向小船的下水台阶和花园门都不在步行路线上。"
         },
         {
           "id": "accessibility",
-          "title": "无障碍",
-          "content": "运河步道为步行道，部分路段有台阶与拱桥，轮椅与婴儿车通行受限。相邻的外围街道与附近的海滨步道更为平坦易行。若行动不便，可改为沿 Grand 运河短途往返，而非走完整环线。"
+          "title": "过桥前先看回程",
+          "content": "拱桥另一端的坡度从桥下未必看得清。推车或使用轮椅时，先看看落桥处和转身空间。岸边变窄或有围挡，沿同一侧退回 Dell 即可。"
         }
       ],
       "faq": [
         {
-          "q": "威尼斯运河步行环线需要多久？",
-          "a": "以轻松节奏走完六条运河、含拍照停留约需 45-60 分钟。若只沿 Grand 运河短途往返，20-30 分钟即可。"
+          "q": "短程该留多久？",
+          "a": "如果只有半小时，去程走到第 15 分钟就折返，即使还没到 Grand。回海滩或取车要另留时间。"
         },
         {
-          "q": "威尼斯运河步行从哪里开始？",
-          "a": "从 Dell Avenue 与 Venice Boulevard 相交处进入，位于 Pacific Avenue 西侧，是主要门户、停车最方便，距威尼斯海滩步行约 10 分钟。"
+          "q": "先看到 Linnie 怎么办？",
+          "a": "你在 Carroll 南边。沿 Dell 向北走一条水道的距离就能接上路线，过桥口时留意车辆。"
         },
         {
-          "q": "威尼斯运河步行免费吗？",
-          "a": "免费。运河是一处对公众开放的住宅街区，步道免费且开放，无需门票、导游费或预约。"
+          "q": "从 Dell 怎么回海滩？",
+          "a": "沿 Dell 向北返回 South Venice Boulevard，左转向西，从人行横道过 Pacific Avenue，继续走向 Ocean Front Walk。"
         },
         {
-          "q": "可以推婴儿车或坐轮椅走运河步道吗？",
-          "a": "部分步道有台阶与拱桥，通行受限。平坦的外围街道与海滨步道是更便捷的选择。沿 Grand 运河短途往返是最可行的方案。"
+          "q": "能避开拱桥吗？",
+          "a": "沿 Carroll 北岸往返即可。路面和宽度要现场判断，不能保证全程无台阶。"
+        },
+        {
+          "q": "能让司机在第一座桥上停车等我吗？",
+          "a": "选桥外允许临停的路边会合。从 Venice Boulevard 向南是步行方向，Dell 桥上的车流往北。"
+        },
+        {
+          "q": "在哪里停下拍照合适？",
+          "a": "在公共步道较宽处让行后再拍桥景。留出院门前的通道，镜头避开住宅窗户，也不要走上码头。"
         }
       ]
     },

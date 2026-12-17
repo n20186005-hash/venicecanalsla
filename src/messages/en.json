@@ -23,8 +23,7 @@
   "hero": {
     "title": "Venice Canals Los Angeles – Historic District Walking Guide",
     "subtitle": "From Dell Avenue to the footpaths along Carroll Canal",
-    "rating": "4.6",
-    "reviewCount": "13,207 reviews",
+    "reviewCount": "{count} reviews",
     "type": "Historic District · LA Must-Visit",
     "freeBadge": "Free · Open 24/7",
     "openMaps": "View Location",

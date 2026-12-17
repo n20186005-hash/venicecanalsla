@@ -1,6 +1,7 @@
 'use client';
 
 import { useTranslations } from 'next-intl';
+import { SITE } from '@/lib/site';
 
 export default function BasicInfo() {
   const t = useTranslations('basicInfo');
@@ -21,7 +22,7 @@ export default function BasicInfo() {
           <InfoCard title={t('type')} value={t('typeValue')} />
           <InfoCard title={t('country')} value={t('countryValue')} />
           <InfoCard title={t('city')} value={t('cityValue')} />
-          <InfoCard title={t('googleRating')} value="4.6/5 (13,030)" />
+          <InfoCard title={t('googleRating')} value={`${SITE.rating}/5 (${SITE.reviewCount})`} />
           <InfoCard title={t('plusCode')} value={t('plusCodeValue')} />
           <div className="md:col-span-2 lg:col-span-3">
             <InfoCard title={t('address')} value={t('addressValue')} />

@@ -23,8 +23,7 @@
   "hero": {
     "title": "洛杉矶威尼斯运河｜历史街区步行游览指南",
     "subtitle": "从 Dell Avenue 走到 Carroll Canal 岸边",
-    "rating": "4.6",
-    "reviewCount": "13,207 条评价",
+    "reviewCount": "{count} 条评价",
     "type": "历史街区 · 洛杉矶必游",
     "freeBadge": "免费 · 全天开放",
     "openMaps": "查看位置",

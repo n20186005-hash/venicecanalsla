@@ -2,7 +2,7 @@
 
 import { useTranslations } from 'next-intl';
 
-export default function TicketsSection() {
+export default function TicketsSection({ tourUrl, locale }: { tourUrl: string; locale: string }) {
   const t = useTranslations('tickets');
 
   return (
@@ -62,6 +62,13 @@ export default function TicketsSection() {
               </div>
             </div>
           </div>
+        </div>
+
+        <div className="mt-6 rounded-xl p-5 sm:p-6" style={{ background: 'var(--bg-tertiary)', border: '1px solid var(--border-color)' }}>
+          <h3 className="font-display text-xl font-semibold" style={{ color: 'var(--text-primary)' }}>{locale === 'zh' ? '可选：Venice Beach 艺术与历史导览' : 'Optional: Venice Beach art and history walking tour'}</h3>
+          <p className="mt-2 text-sm leading-relaxed" style={{ color: 'var(--text-secondary)' }}>{locale === 'zh' ? '这项约两小时的英语导览包含运河步道及其他 Venice Beach 景点。运河公共步道免费开放，无需购买导览。' : 'This approximately two-hour English-language guided walk includes the canal walkways and other Venice Beach sights. The public canal paths are free to visit; a tour is optional.'}</p>
+          <a href={tourUrl} target="_blank" rel="sponsored noopener noreferrer" className="tour-link mt-4">{locale === 'zh' ? '查看 Viator 导览详情' : 'View tour details on Viator'}</a>
+          <p className="mt-3 text-sm" style={{ color: 'var(--text-secondary)' }}>{locale === 'zh' ? '通过此链接预订，我们可能获得佣金。' : 'We may earn a commission if you book through this link.'}</p>
         </div>
 
         {/* Guided Tour */}

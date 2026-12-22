@@ -120,7 +120,7 @@ export default async function HomePage({
         <BasicInfo />
         <WeatherSection />
         <HoursSection />
-        <TicketsSection />
+        <TicketsSection tourUrl="https://www.viator.com/tours/Los-Angeles/Venice-Beach-Art-and-History-Walking-Tour/d645-295253P4?pid=P00339361&amp;mcid=42383&amp;medium=link&amp;campaign=venicecanalsla" locale={locale} />
         <TransportSection />
         <InfoSection />
         <RouteSection />

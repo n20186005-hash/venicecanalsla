@@ -69,6 +69,7 @@ function PrivacyContent() {
               </p>
             </div>
           ))}
+          <div><h2 className="font-display text-xl font-semibold mb-3" style={{ color: 'var(--text-primary)' }}>{locale === 'zh' ? '联盟链接' : 'Affiliate links'}</h2><p className="leading-relaxed" style={{ color: 'var(--text-secondary)' }}>{locale === 'zh' ? '如果您点击 Viator 链接，Viator 可能使用 Cookie 或类似技术记录推荐并依其隐私政策处理信息。若您预订，我们可能获得佣金。' : 'If you follow a Viator link, Viator may use cookies or similar technology to record the referral and process information under its own privacy policy. We may earn a commission if you book.'}</p></div>
         </div>
       </div>
     </div>

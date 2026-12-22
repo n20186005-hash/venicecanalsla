@@ -119,33 +119,6 @@ export default async function LocaleLayout({
   return (
     <html lang={locale === 'zh' ? 'zh-CN' : 'en'} suppressHydrationWarning>
       <head>
-        {/* Google Analytics 4 - honours saved cookie preferences before the library loads */}
-        <script async src={`https://www.googletagmanager.com/gtag/js?id=${SITE.ga4Id}`} />
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `
-              window.dataLayer = window.dataLayer || [];
-              function gtag(){dataLayer.push(arguments);}
-              gtag('js', new Date());
-              (function() {
-                var consent = {
-                  'ad_storage': 'denied',
-                  'ad_user_data': 'denied',
-                  'ad_personalization': 'denied',
-                  'analytics_storage': 'denied'
-                };
-                try {
-                  var prefs = JSON.parse(localStorage.getItem('cookiePrefs') || 'null');
-                  if (prefs && prefs.analytics) {
-                    consent.analytics_storage = 'granted';
-                  }
-                } catch(e) {}
-                gtag('consent', 'default', consent);
-                gtag('config', '${SITE.ga4Id}', { 'anonymize_ip': true });
-              })();
-            `,
-          }}
-        />
         <script
           dangerouslySetInnerHTML={{
             __html: `

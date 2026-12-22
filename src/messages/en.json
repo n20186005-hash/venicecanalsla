@@ -248,109 +248,11 @@
     "items": []
   },
   "weather": {
-    "title": "Live Weather & 7-Day Forecast",
-    "subtitle": "Local conditions and day-by-day, ready-to-use tips for the Venice canals and nearby Venice Beach - so you know exactly what to wear and whether to pack an umbrella.",
-    "now": "Now",
-    "feelsLike": "Feels like",
-    "high": "High",
-    "low": "Low",
-    "uv": "UV",
-    "humidity": "Humidity",
-    "precip": "Rain chance",
-    "wind": "Wind",
-    "windLevel": {
-      "calm": "Calm",
-      "gentle": "Gentle breeze",
-      "fresh": "Fresh breeze",
-      "strong": "Strong wind"
-    },
-    "uvLevels": {
-      "low": "low",
-      "moderate": "moderate",
-      "high": "high",
-      "veryHigh": "very high",
-      "extreme": "extreme"
-    },
-    "sea": "Venice Beach today",
-    "seaTemp": "Sea temp",
-    "waveHeight": "Waves",
-    "today": "Today",
-    "loading": "Fetching the latest forecast...",
-    "updated": "Updated",
-    "refresh": "Refresh",
-    "retry": "Try again",
-    "unavailableTitle": "Live weather is temporarily unavailable.",
-    "unavailableDesc": "Please check your weather app before heading out to the canals.",
-    "attribution": "Weather data by Open-Meteo.com",
-    "codes": {
-      "clear": "Clear sky",
-      "mainlyClear": "Mainly clear",
-      "partlyCloudy": "Partly cloudy",
-      "overcast": "Overcast",
-      "fog": "Fog",
-      "drizzle": "Light drizzle",
-      "freezingDrizzle": "Freezing drizzle",
-      "rain": "Rain",
-      "freezingRain": "Freezing rain",
-      "snowfall": "Snow",
-      "snowGrains": "Snow grains",
-      "showers": "Rain showers",
-      "snowShowers": "Snow showers",
-      "thunderstorm": "Thunderstorm",
-      "thunderstormHail": "Thunderstorm with hail"
-    },
-    "advice": {
-      "title": "Smart tips for this day",
-      "alertTitle": "Weather alert",
-      "alertNone": "No active weather warnings - a safe day to visit.",
-      "whatToWear": "What to wear",
-      "planVisit": "Plan your visit",
-      "packList": "Things to pack",
-      "dress": {
-        "hot": "Light, breathable, light-colored clothing - it stays warm all day.",
-        "cool": "Pack a light layer for cooler mornings and evenings.",
-        "cold": "Cold conditions - a warm coat is a must.",
-        "rainLight": "Water-resistant shoes - paths can get slippery.",
-        "rainHeavy": "A waterproof jacket - expect rain combined with wind.",
-        "wind": "Windy - wide-brim hats and loose dresses may blow around.",
-        "baseline": "Casual comfortable clothes; a light layer helps by the ocean."
-      },
-      "plan": {
-        "sunny": "Great for the outdoor canal stroll and golden-hour photos.",
-        "cloudy": "Soft light all day - ideal for canal photography.",
-        "rainHigh": "High chance of rain - prefer indoor spots and postpone beach time.",
-        "rainLight": "Light rain may interrupt long outdoor plans - keep them flexible.",
-        "rainHeavy": "Not ideal for outdoors; canal paths get slippery and some water activities may stop.",
-        "thunder": "Thunderstorms expected - stay away from open water and the beach.",
-        "wind": "Some beach water activities may pause in the wind.",
-        "hot": "Avoid the midday heat - walk the canals early morning or evening.",
-        "fog": "Fog may hide ocean views, but the canals are still walkable.",
-        "roughSea": "Rough surf - avoid swimming or going near the rocks today.",
-        "baseline": "A relaxed walk along the six canals suits these conditions."
-      },
-      "carry": {
-        "umbrella": "Umbrella (high rain chance)",
-        "compactUmbrella": "A small foldable umbrella",
-        "raincoat": "Raincoat rather than a long umbrella in this wind",
-        "sunblock": "Sunscreen",
-        "sunglasses": "Sunglasses",
-        "hat": "Sun hat",
-        "water": "Plenty of drinking water",
-        "layer": "A light jacket for temperature swings",
-        "warm": "Warm coat, scarf and gloves",
-        "mask": "A mask if you are sensitive to foggy air",
-        "camera": "Camera or phone - very photogenic conditions",
-        "baseline": "Phone, water and your usual day-out essentials"
-      },
-      "risk": {
-        "heavyRain": "Heavy rain expected - avoid low-lying areas; canal walkways may be slippery.",
-        "thunder": "Lightning risk - do not shelter under trees or near open water.",
-        "strongWind": "Strong winds - keep clear of the shoreline, rocks and loose structures.",
-        "denseFog": "Dense fog - low visibility for cyclists and drivers on the beach path.",
-        "heat": "Very hot conditions - limit time outdoors around midday.",
-        "roughSea": "Large waves - do not swim near rocks or the jetty."
-      }
-    }
+    "title": "Official Weather & Surf Forecasts",
+    "subtitle": "Check the National Weather Service before visiting the canals or heading to Venice Beach. The forecasts and advisories open in English.",
+    "localForecast": "Venice area weather forecast",
+    "surfForecast": "Los Angeles County beach surf and advisories",
+    "marineForecast": "Santa Monica Bay coastal waters forecast"
   },
   "amenities": {
     "title": "Visitor Facilities & Practical Information",
@@ -574,7 +476,7 @@
     },
     "marketing": {
       "title": "Marketing Cookies",
-      "description": "Used to track visitors across websites."
+      "description": "This guide keeps marketing cookies off."
     },
     "save": "Save Preferences",
     "saved": "Preferences saved!"

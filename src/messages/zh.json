@@ -248,109 +248,11 @@
     "items": []
   },
   "weather": {
-    "title": "实时天气与 7 日预报",
-    "subtitle": "威尼斯运河及周边威尼斯海滩的实时天气与逐日出行建议——帮你直接判断今天穿什么、要不要带伞、适合怎么玩。",
-    "now": "现在",
-    "feelsLike": "体感",
-    "high": "最高",
-    "low": "最低",
-    "uv": "紫外线",
-    "humidity": "湿度",
-    "precip": "降水概率",
-    "wind": "风",
-    "windLevel": {
-      "calm": "微风",
-      "gentle": "和风",
-      "fresh": "风力较大",
-      "strong": "大风"
-    },
-    "uvLevels": {
-      "low": "弱",
-      "moderate": "中等",
-      "high": "强",
-      "veryHigh": "很强",
-      "extreme": "极强"
-    },
-    "sea": "威尼斯海滩 · 今日海边",
-    "seaTemp": "海水温度",
-    "waveHeight": "浪高",
-    "today": "今天",
-    "loading": "正在获取最新天气…",
-    "updated": "更新于",
-    "refresh": "刷新",
-    "retry": "重新加载",
-    "unavailableTitle": "实时天气数据暂时不可用。",
-    "unavailableDesc": "出发前往运河区前，请通过常用的天气应用查看当地天气。",
-    "attribution": "天气数据由 Open-Meteo.com 提供",
-    "codes": {
-      "clear": "晴",
-      "mainlyClear": "晴间多云",
-      "partlyCloudy": "局部多云",
-      "overcast": "阴天",
-      "fog": "有雾",
-      "drizzle": "毛毛雨",
-      "freezingDrizzle": "冻毛毛雨",
-      "rain": "有雨",
-      "freezingRain": "冻雨",
-      "snowfall": "下雪",
-      "snowGrains": "米雪",
-      "showers": "阵雨",
-      "snowShowers": "阵雪",
-      "thunderstorm": "雷阵雨",
-      "thunderstormHail": "雷雨伴冰雹"
-    },
-    "advice": {
-      "title": "当日出行建议",
-      "alertTitle": "风险提醒",
-      "alertNone": "当前无气象预警，适合安心出行。",
-      "whatToWear": "出行穿搭",
-      "planVisit": "游玩安排",
-      "packList": "随身物品",
-      "dress": {
-        "hot": "气温偏高，建议轻薄、透气、浅色衣物。",
-        "cool": "昼夜温差大，建议备一件薄外套，方便增减衣物。",
-        "cold": "气温偏低，注意防寒保暖，厚外套必备。",
-        "rainLight": "有小雨、路面湿滑，建议穿防滑鞋或防水鞋。",
-        "rainHeavy": "风雨较大，建议穿防水外套。",
-        "wind": "风力偏大，帽子易被吹落，不建议穿宽松长裙。",
-        "baseline": "正常休闲穿搭即可，海边早晚风凉，可带件薄外套。"
-      },
-      "plan": {
-        "sunny": "适合户外游览，运河步道与傍晚日落都很适合。",
-        "cloudy": "光线柔和，全天都很适合沿运河拍照。",
-        "rainHigh": "降水概率高，建议优先室内场馆，海边游玩可延后。",
-        "rainLight": "可能有小雨，户外长时间行程建议灵活安排。",
-        "rainHeavy": "不建议户外游玩，运河步道湿滑，部分水上项目可能停运。",
-        "thunder": "预计有雷雨，请远离开阔水面与海滩。",
-        "wind": "海边部分水上项目可能受大风影响停航停运。",
-        "hot": "避开正午高温时段，建议清晨或傍晚游览运河。",
-        "fog": "大雾可能影响观海景，运河区内仍可正常游览。",
-        "roughSea": "今日浪大，不建议下海游泳或靠近礁石区。",
-        "baseline": "当前天气很适合沿六条运河轻松漫步。"
-      },
-      "carry": {
-        "umbrella": "雨伞（降水概率较高）",
-        "compactUmbrella": "折叠伞",
-        "raincoat": "雨衣（风大时不建议带长柄伞）",
-        "sunblock": "防晒霜",
-        "sunglasses": "太阳镜",
-        "hat": "遮阳帽",
-        "water": "充足饮用水",
-        "layer": "薄外套（早晚温差用）",
-        "warm": "厚外套、围巾等保暖装备",
-        "mask": "对雾敏感的游客建议佩戴口罩",
-        "camera": "相机/手机——今天运河区非常上镜",
-        "baseline": "手机、饮用水等日常出游必备即可"
-      },
-      "risk": {
-        "heavyRain": "降雨较强：避开低洼积水区域，运河步道湿滑注意防滑。",
-        "thunder": "谨防雷电：勿在树下或开阔水面附近逗留。",
-        "strongWind": "大风天气：请远离海边礁石与易被吹动的设施。",
-        "denseFog": "大雾天气：海边步道能见度低，注意往来车辆与自行车。",
-        "heat": "高温天气：减少正午时段户外活动，注意防暑。",
-        "roughSea": "浪高较大：请勿在礁石或防波堤附近下海游泳。"
-      }
-    }
+    "title": "官方天气与海况预报",
+    "subtitle": "出发前可查阅美国国家气象局发布的运河周边天气和 Venice Beach 海况。预报与警报页面为英文。",
+    "localForecast": "Venice 一带天气预报",
+    "surfForecast": "洛杉矶县海滩浪况与警报",
+    "marineForecast": "Santa Monica Bay 近岸海况预报"
   },
   "amenities": {
     "title": "游览设施与实用信息",
@@ -574,7 +476,7 @@
     },
     "marketing": {
       "title": "营销 Cookie",
-      "description": "用于跨网站追踪访客。"
+      "description": "本站关闭营销 Cookie。"
     },
     "save": "保存设置",
     "saved": "设置已保存！"

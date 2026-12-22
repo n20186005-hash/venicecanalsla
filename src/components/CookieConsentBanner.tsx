@@ -2,42 +2,14 @@
 
 import { useTranslations, useLocale } from 'next-intl';
 import { useEffect, useState } from 'react';
+import { saveAnalyticsPreference, subscribeToAnalyticsPreference } from '@/lib/analyticsConsent';
 
 export default function CookieConsentBanner() {
   const t = useTranslations('cookieBanner');
   const locale = useLocale();
   const [visible, setVisible] = useState(false);
 
-  useEffect(() => {
-    try {
-      const hasChoice = localStorage.getItem('cookiePrefs') !== null;
-      if (!hasChoice) setVisible(true);
-    } catch {
-      setVisible(true);
-    }
-  }, []);
-
-  function apply(analytics: boolean) {
-    try {
-      localStorage.setItem('cookiePrefs', JSON.stringify({ analytics, marketing: false }));
-    } catch {
-      /* storage unavailable - proceed without persisting */
-    }
-    try {
-      const w = window as any;
-      if (typeof w.gtag === 'function') {
-        w.gtag('consent', 'update', {
-          ad_storage: 'denied',
-          ad_user_data: 'denied',
-          ad_personalization: 'denied',
-          analytics_storage: analytics ? 'granted' : 'denied',
-        });
-      }
-    } catch {
-      /* gtag not loaded yet - preference is still saved for the next page view */
-    }
-    setVisible(false);
-  }
+  useEffect(() => subscribeToAnalyticsPreference((choice) => setVisible(choice === null)), []);
 
   if (!visible) return null;
 
@@ -63,14 +35,14 @@ export default function CookieConsentBanner() {
       </div>
       <div className="flex flex-wrap items-center gap-3">
         <button
-          onClick={() => apply(true)}
+          onClick={() => saveAnalyticsPreference(true)}
           className="px-4 py-2 rounded-full text-sm font-medium text-white transition-colors"
           style={{ background: 'var(--accent)' }}
         >
           {t('accept')}
         </button>
         <button
-          onClick={() => apply(false)}
+          onClick={() => saveAnalyticsPreference(false)}
           className="px-4 py-2 rounded-full text-sm font-medium transition-colors"
           style={{
             background: 'var(--bg-tertiary)',

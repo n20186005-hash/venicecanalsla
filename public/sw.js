@@ -5,7 +5,7 @@
  * The worker never blocks requests and is safe on hosts that serve the
  * site behind the next-intl middleware.
  */
-const CACHE = 'venicecanals-v1';
+const CACHE = 'venicecanals-v2';
 const OFFLINE_FALLBACK = '/zh';
 
 self.addEventListener('install', () => {
@@ -17,7 +17,7 @@ self.addEventListener('activate', (event) => {
     (async () => {
       const keys = await caches.keys();
       await Promise.all(
-        keys.filter((key) => key !== CACHE).map((key) => caches.delete(key))
+        keys.filter((key) => key.startsWith('venicecanals-') && key !== CACHE).map((key) => caches.delete(key))
       );
       await self.clients.claim();
     })()

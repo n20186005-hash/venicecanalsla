@@ -2,6 +2,7 @@
 
 import { useTranslations, useLocale } from 'next-intl';
 import { useState, useEffect } from 'react';
+import { readAnalyticsPreference, saveAnalyticsPreference } from '@/lib/analyticsConsent';
 
 function CookieToggle({
   label,
@@ -43,6 +44,8 @@ function CookieToggle({
       <button
         onClick={locked ? undefined : onToggle}
         className={`cookie-toggle flex-shrink-0 ${enabled ? 'active' : ''} ${locked ? 'opacity-60 cursor-not-allowed' : ''}`}
+        role="switch"
+        aria-checked={enabled}
         aria-label={`${t('toggle')} ${label}`}
         disabled={locked}
       />
@@ -58,32 +61,17 @@ export default function CookieSettingsClient() {
   const homeHref = `/${locale}`;
 
   const [analytics, setAnalytics] = useState(false);
-  const [marketing, setMarketing] = useState(false);
   const [saved, setSaved] = useState(false);
 
   useEffect(() => {
-    try {
-      const prefs = JSON.parse(localStorage.getItem('cookiePrefs') || '{}');
-      if (prefs.analytics) setAnalytics(true);
-      if (prefs.marketing) setMarketing(true);
-    } catch {}
+    setAnalytics(readAnalyticsPreference() === true);
   }, []);
 
   function handleSave() {
-    localStorage.setItem('cookiePrefs', JSON.stringify({ analytics, marketing }));
-    // Reflect the new choice in GA4 consent state immediately.
-    try {
-      const w = window as any;
-      if (typeof w.gtag === 'function') {
-        w.gtag('consent', 'update', {
-          analytics_storage: analytics ? 'granted' : 'denied',
-        });
-      }
-    } catch (e) {
-      /* ignore */
+    if (saveAnalyticsPreference(analytics)) {
+      setSaved(true);
+      setTimeout(() => setSaved(false), 2000);
     }
-    setSaved(true);
-    setTimeout(() => setSaved(false), 2000);
   }
 
   return (
@@ -125,8 +113,9 @@ export default function CookieSettingsClient() {
           <CookieToggle
             label={t('marketing.title')}
             description={t('marketing.description')}
-            enabled={marketing}
-            onToggle={() => setMarketing(!marketing)}
+            enabled={false}
+            onToggle={() => {}}
+            locked
           />
         </div>
 

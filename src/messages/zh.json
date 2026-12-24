@@ -483,7 +483,7 @@
   },
   "cookieBanner": {
     "label": "Cookie 使用偏好",
-    "text": "本站为非营利科普网站，仅在您允许的情况下使用一个轻量的分析型 Cookie，用于了解访客如何使用本站。您可以选择接受、仅使用必要 Cookie，或在“Cookie 设置”中精细化调整。",
+    "text": "本站为独立科普网站，仅在您允许的情况下使用一个轻量的分析型 Cookie，用于了解访客如何使用本站。您可以选择接受、仅使用必要 Cookie，或在“Cookie 设置”中精细化调整。",
     "accept": "接受",
     "essentialOnly": "仅必要",
     "settings": "Cookie 设置"

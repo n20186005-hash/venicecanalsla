@@ -2,6 +2,7 @@ import { useTranslations } from 'next-intl';
 
 const GUIDES = [
   'walking-map',
+  'regional-map',
   'parking-directions',
   'visitor-guide',
   'photo-spots',
@@ -38,7 +39,9 @@ export default function GuidesSection({ locale }: { locale: string }) {
                 className="text-base font-semibold"
                 style={{ color: 'var(--text-primary)' }}
               >
-                {guideT(`${key}.navLabel`)}
+                {key === 'regional-map'
+                  ? (locale === 'zh' ? '区域地图 · 五条主题路线' : 'Regional map · Five themed routes')
+                  : guideT(`${key}.navLabel`)}
               </span>
             </a>
           ))}

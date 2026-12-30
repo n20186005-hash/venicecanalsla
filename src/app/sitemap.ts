@@ -7,6 +7,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
     '',
     '/walking-map',
+    '/regional-map',
     '/parking-directions',
     '/visitor-guide',
     '/photo-spots',

@@ -1,0 +1,207 @@
+[
+  {
+    "color": "#863f6d",
+    "title": "Culture · From canal to marquee",
+    "titleZh": "人文线 · 从水巷到霓虹街牌",
+    "time": "2–3 h",
+    "timeZh": "2–3 小时",
+    "intro": "Walk north from the canals to Windward, then west to the ocean. If you like architecture, compare the scale of the footbridges with the arcades at the beach. Allow 20–30 minutes to walk back.",
+    "introZh": "从运河向北到温德沃德大道，再向西到海边。喜欢建筑的话，留意小桥和海边骑楼的尺度变化。步行返回预留 20–30 分钟。",
+    "stops": [
+      {
+        "x": 204,
+        "y": 257,
+        "path": "walking-map",
+        "name": "Carroll Canal",
+        "nameZh": "卡罗尔运河",
+        "note": "Start at Dell Avenue early. Spend 25–35 min on the public bank watching bridge arches double in the water. Free, no booking. Leave private steps clear.",
+        "noteZh": "清晨从戴尔大道出发，沿公共岸道走 25–35 分钟，看桥拱与倒影合成圆圈。免费免约，别在住户台阶上停留。"
+      },
+      {
+        "x": 171,
+        "y": 200,
+        "path": "nearby/venice-sign",
+        "name": "Venice Sign",
+        "nameZh": "威尼斯街牌",
+        "note": "Walk 15–25 min via Venice Boulevard and Pacific Avenue to Windward. Give the replica of the 1905 sign 10–15 min in the morning light. Photograph from the sidewalk for free, no booking.",
+        "noteZh": "经威尼斯大道、太平洋大道步行 15–25 分钟到温德沃德大道。趁上午光线，用 10–15 分钟从人行道拍摄复刻的 1905 年街牌。免费免约。"
+      },
+      {
+        "x": 128,
+        "y": 214,
+        "path": "nearby/venice-boardwalk",
+        "name": "Venice Boardwalk",
+        "nameZh": "威尼斯海滨步道",
+        "note": "Follow Windward toward the sea for 5–10 min. Late morning, spend 30–40 min tracing murals and shop signs along Ocean Front Walk. Free to stroll without a reservation.",
+        "noteZh": "沿温德沃德大道向海走 5–10 分钟。近中午留 30–40 分钟，沿海滨步道找壁画、看店招。公共步道免费免约。"
+      }
+    ],
+    "source": "https://venicechamber.net/venice-sign/",
+    "label": "History of the sign",
+    "labelZh": "街牌沿革"
+  },
+  {
+    "color": "#116550",
+    "title": "Ecology · Harbor and marsh",
+    "titleZh": "生态线 · 游艇港与湿地",
+    "time": "3–4 h",
+    "timeZh": "3–4 小时",
+    "intro": "For birders, start early and check the Fiji gate hours first. Drive south to Marina del Rey and return by car from the village (20–35 min back). Bring water and leave pets at home.",
+    "introZh": "适合观鸟者。先查斐济步道开放时间，再早起向南开到玛丽安德尔湾。结束后从渔人村开回运河约 20–35 分钟。带水，宠物留在家中。",
+    "stops": [
+      {
+        "x": 274,
+        "y": 318,
+        "path": "nearby/burton-chace-park",
+        "name": "Burton Chace Park",
+        "nameZh": "伯顿切斯公园",
+        "note": "Drive 15–30 min from the canals to Mindanao Way. Spend 30–40 min in the morning scanning channel markers for resting birds. Free walk, no booking. Budget for parking.",
+        "noteZh": "从运河开车 15–30 分钟到棉兰老路。早上沿水边走 30–40 分钟，看看航标上有没有鸟停歇。步行免费免约，另留停车费。"
+      },
+      {
+        "x": 284,
+        "y": 371,
+        "path": "nearby/ballona-wetlands",
+        "name": "Ballona Wetlands · Fiji Trail",
+        "nameZh": "巴洛纳湿地 · 斐济步道",
+        "note": "Allow 10–20 min by car via Admiralty Way to 13730 Fiji Way. Plan 30–45 min before noon on the public path. The state lists Wed–Sat, 8 am–1 pm for independent walks. Check signs for fees. Use the Fiji address here. The West Culver entrance in the area guide is for guided events only.",
+        "noteZh": "经海军部路开车 10–20 分钟到 Fiji Way 13730 号。中午前留 30–45 分钟走公共步道。州政府列出的自助时段为周三至周六上午 8 点至下午 1 点，无需约团，收费看现场。请按此处斐济路地址前往，景点页所列西卡尔弗入口只供导览活动使用。"
+      },
+      {
+        "x": 238,
+        "y": 396,
+        "path": "nearby/fishermans-village",
+        "name": "Fisherman’s Village",
+        "nameZh": "渔人村",
+        "note": "Allow 5–15 min to move to village parking along Fiji Way. Before lunch, spend 25–40 min by the lighthouse comparing open water with the marsh. Public frontage needs no ticket or booking. Parking may cost extra.",
+        "noteZh": "沿斐济路换到渔人村停车区，预留 5–15 分钟。午餐前花 25–40 分钟在灯塔边比较开阔水面与湿地。公共滨水区免票免约，停车可能收费。"
+      }
+    ],
+    "source": "https://wildlife.ca.gov/Lands/Places-to-Visit/Ballona-Wetlands-ER",
+    "label": "Check public access",
+    "labelZh": "核对保护区开放安排"
+  },
+  {
+    "color": "#065387",
+    "title": "Coast · Pier to skate bowls",
+    "titleZh": "滨海线 · 从钓鱼码头到滑板池",
+    "time": "2½–3½ h",
+    "timeZh": "2.5–3.5 小时",
+    "intro": "A northbound walk for photographers. Start south at Washington Boulevard and keep the ocean on your left. Use the pedestrian path and allow 20–30 min back to the canals on foot.",
+    "introZh": "适合拍照。先往南到华盛顿大道，再沿海向北，让海始终在左手边。走人行步道，最后步行回运河留 20–30 分钟。",
+    "stops": [
+      {
+        "x": 184,
+        "y": 325,
+        "path": "nearby/venice-fishing-pier",
+        "name": "Venice Fishing Pier",
+        "nameZh": "威尼斯钓鱼码头",
+        "note": "Walk 10–20 min from the canals via Washington. In midafternoon, spend 20–30 min framing the pilings from shore. Free, no booking. Stay ashore if the deck is closed.",
+        "noteZh": "从运河经华盛顿大道步行 10–20 分钟。下午在岸上花 20–30 分钟拍桥墩的纵深。免费免约，桥面封闭时留在岸上。"
+      },
+      {
+        "x": 139,
+        "y": 292,
+        "path": "nearby/muscle-beach-venice",
+        "name": "Muscle Beach",
+        "nameZh": "肌肉海滩",
+        "note": "Walk north along Ocean Front Walk for 20–30 min. Spend 15–20 min outside the gym fence in the late afternoon. Watching is free without booking. Workouts have separate rules.",
+        "noteZh": "沿海滨步道向北走 20–30 分钟。下午稍晚在健身场围栏外看 15–20 分钟。旁观免费免约，进场训练另有规定。"
+      },
+      {
+        "x": 101,
+        "y": 256,
+        "path": "nearby/venice-skatepark",
+        "name": "Venice Skatepark",
+        "nameZh": "威尼斯滑板公园",
+        "note": "Walk 5–10 min toward the beachside bowls. With daylight left, watch shadows travel over the curves for 20–30 min. Free viewing, no booking. Keep off the riding surface.",
+        "noteZh": "朝靠海的滑板池走 5–10 分钟。趁天亮花 20–30 分钟看影子沿弧面滑动。外围观看免费免约，别踏进滑行区。"
+      }
+    ],
+    "source": "https://beaches.lacounty.gov/venice-beach/",
+    "label": "County beach guide",
+    "labelZh": "县政府海滩指南"
+  },
+  {
+    "color": "#994014",
+    "title": "Family · Santa Monica at child pace",
+    "titleZh": "亲子线 · 慢游圣莫尼卡",
+    "time": "4–5 h",
+    "timeZh": "4–5 小时",
+    "intro": "For families who want a playground break before the rides. Travel north once and walk between stops. Follow temporary pier access signs during bridge work. Allow 25–45 min by car back to Venice.",
+    "introZh": "适合想先在公园活动再玩游乐设施的家庭。先向北乘车，再步行串联三站。码头桥施工期间按临时指示通行。乘车回威尼斯留 25–45 分钟。",
+    "stops": [
+      {
+        "x": 135,
+        "y": 119,
+        "path": "nearby/tongva-park",
+        "name": "Tongva Park",
+        "nameZh": "通瓦公园",
+        "note": "Drive 20–40 min from the canals and allow extra time for paid parking. Spend 35–50 min before lunch following winding paths toward the lookout. Free park visit, no booking.",
+        "noteZh": "从运河乘车 20–40 分钟，另留时间找付费车位。午餐前花 35–50 分钟沿曲径走到观景处。公园免费免约。"
+      },
+      {
+        "x": 90,
+        "y": 133,
+        "path": "nearby/santa-monica-pier",
+        "name": "Santa Monica Pier",
+        "nameZh": "圣莫尼卡码头",
+        "note": "Walk 10–25 min from Ocean Avenue by the signed approach. At midday, take 20–30 min to spot the carousel pavilion and choose a meeting point. Walking the deck is free without booking.",
+        "noteZh": "从海洋大道沿指示步行 10–25 分钟。中午留 20–30 分钟找旋转木马亭，约好集合点。逛栈桥免费免约。"
+      },
+      {
+        "x": 51,
+        "y": 159,
+        "path": "nearby/pacific-park",
+        "name": "Pacific Park",
+        "nameZh": "太平洋游乐园",
+        "note": "Continue 5–10 min along the deck. Allow 60–90 min after lunch, including queues. Check the ride calendar and height rules before buying ride tickets. You can skip the rides and enjoy the view.",
+        "noteZh": "沿栈桥继续走 5–10 分钟。午后留 60–90 分钟含排队。先确认设施运营日历和身高要求，再买游乐票。只看海也可以。"
+      }
+    ],
+    "source": "https://pacpark.com/",
+    "label": "Check ride operations",
+    "labelZh": "核对设施运营安排"
+  },
+  {
+    "color": "#594197",
+    "title": "Countryside · Malibu Creek State Park",
+    "titleZh": "乡野线 · 马里布溪州立公园",
+    "time": "5–7 h",
+    "timeZh": "5–7 小时",
+    "intro": "For walkers with a car and a separate day. Drive northwest to the Las Virgenes Road entrance near Calabasas. Follow High Road out and back. Allow 45–70 min to retrace the trail and 60–100 min to drive back to Venice, longer in traffic.",
+    "introZh": "适合另留一天的自驾徒步者。向西北开到卡拉巴萨斯附近的拉斯维尔赫内斯路入口。沿高路原路往返，返程徒步留 45–70 分钟，开回威尼斯留 60–100 分钟，堵车另计。",
+    "stops": [
+      {
+        "x": 158,
+        "y": 46,
+        "path": "",
+        "name": "Grassland Trail junction",
+        "nameZh": "草地步道交会处",
+        "note": "Drive 60–100 min from Venice to the main day lot. Pay for day parking, then walk west on Crags Road for 10–15 min. Pause 10 min in the morning to trace the grassland edge. No guided booking needed.",
+        "noteZh": "从威尼斯开车 60–100 分钟到日间主停车区。付停车费后沿克拉格斯路向西走 10–15 分钟。早上留 10 分钟辨认草地边缘，无需预约导览。"
+      },
+      {
+        "x": 101,
+        "y": 46,
+        "path": "",
+        "name": "Malibu Creek bridge",
+        "nameZh": "马里布溪桥",
+        "note": "Stay on High Road for 15–25 min and follow the visitor center signs toward the bridge. Spend 10–15 min here before noon looking up the gorge. No additional ticket or booking.",
+        "noteZh": "继续沿高路走 15–25 分钟，按游客中心路标往桥边走。中午前用 10–15 分钟眺望峡谷，无需另购票或预约。"
+      },
+      {
+        "x": 46,
+        "y": 66,
+        "path": "",
+        "name": "Rock Pool",
+        "nameZh": "岩潭",
+        "note": "Before crossing the bridge, take the signed Rock Pool turn to the right. Allow 10–20 min each way and 20–30 min on dry ground before lunch to study volcanic cliffs. No separate ticket or booking. Turn back at closures or high water.",
+        "noteZh": "过桥前按岩潭路标右转，单程约 10–20 分钟。午饭前留 20–30 分钟在干地上看火山岩壁。免另购票或预约，遇封路或涨水就折返。"
+      }
+    ],
+    "source": "https://www.parks.ca.gov/?page_id=614",
+    "label": "State park alerts and fees",
+    "labelZh": "州立公园公告及费用"
+  }
+]

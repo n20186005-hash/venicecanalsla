@@ -31,6 +31,20 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
 
+  // Keep regional maps out of both the HTTP cache and the worker's runtime cache.
+  const regionalMap = /^\/(en|zh)\/regional-map(?:\/|\.html|\/index\.html)?$/.exec(url.pathname);
+  if (regionalMap) {
+    event.respondWith(
+      fetch(request, { cache: 'no-store' }).catch(() => new Response(
+        regionalMap[1] === 'zh'
+          ? '暂时无法加载区域路线图。请联网后重试。'
+          : 'The regional route map is unavailable offline. Reconnect and try again.',
+        { status: 503, headers: { 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store' } }
+      ))
+    );
+    return;
+  }
+
   // Page navigations: network first, cached page as offline fallback.
   if (request.mode === 'navigate') {
     event.respondWith(
